@@ -10,21 +10,21 @@
     "cita": "Datos libres y gratuitos citando a: IANIGLA-CONICET, https://observatorioandino.com/estaciones",
     "url_oficial": "https://observatorioandino.com/A003/"
   },
-  "ultima_actualizacion": "2026-11-29 20:00:00",
+  "ultima_actualizacion": "2026-11-29 21:00:00",
   "actual": {
-    "temp_aire": 6.7,
-    "temp_suelo": 20.1,
-    "hum_rel": 79,
-    "pres_atm": 602.1,
-    "tendencia_presion": "Subiendo (+1.5 mbar)",
-    "vel_viento_kmh": 10.9,
-    "vel_viento_ms": 3.03,
-    "dir_viento_deg": 135,
+    "temp_aire": 5.5,
+    "temp_suelo": 19.4,
+    "hum_rel": 87,
+    "pres_atm": 602.8,
+    "tendencia_presion": "Subiendo (+2.1 mbar)",
+    "vel_viento_kmh": 8.9,
+    "vel_viento_ms": 2.48,
+    "dir_viento_deg": 140,
     "dir_viento_cardinal": "SE",
-    "irradiancia": 1,
+    "irradiancia": 0,
     "alt_nieve": 0.0,
-    "sensacion_termica": 4.5,
-    "punto_rocio": 3.2,
+    "sensacion_termica": 3.4,
+    "punto_rocio": 3.5,
     "precipitacion_horaria": 0.0
   },
   "estadisticas_24h": {
@@ -47,7 +47,7 @@
       "min_time": "11:00",
       "max": 91.8,
       "max_time": "00:00",
-      "avg": 39.9
+      "avg": 40.5
     },
     "pres_atm": {
       "min": 600.6,
@@ -57,27 +57,13 @@
       "avg": 601.9
     },
     "viento_max_kmh": 18.8,
-    "viento_avg_kmh": 9.8,
+    "viento_avg_kmh": 9.9,
     "lluvia_acumulada_24h": 0.0,
     "lluvia_acumulada_48h": 0.0,
     "irradiancia_max": 1200.0,
     "nieve_max_24h": 2.0
   },
   "serie_reciente": [
-    {
-      "fecha": "2026-11-22 20:00",
-      "hora": "20:00",
-      "dia": "22/11",
-      "temp": 11.1,
-      "temp_suelo": 18.9,
-      "hum": 9.0,
-      "pres": 600.1,
-      "viento_kmh": 10.7,
-      "dir_deg": 290.0,
-      "irrad": 0.0,
-      "precip": 0.0,
-      "nieve": 0.0
-    },
     {
       "fecha": "2026-11-22 21:00",
       "hora": "21:00",
@@ -2343,6 +2329,20 @@
       "viento_kmh": 10.9,
       "dir_deg": 135.0,
       "irrad": 1.0,
+      "precip": 0.0,
+      "nieve": 0.0
+    },
+    {
+      "fecha": "2026-11-29 21:00",
+      "hora": "21:00",
+      "dia": "29/11",
+      "temp": 5.5,
+      "temp_suelo": 19.4,
+      "hum": 87.0,
+      "pres": 602.8,
+      "viento_kmh": 8.9,
+      "dir_deg": 140.0,
+      "irrad": 0.0,
       "precip": 0.0,
       "nieve": 0.0
     }
