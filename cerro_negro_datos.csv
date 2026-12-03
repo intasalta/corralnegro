@@ -1,7 +1,7 @@
 Estación: Corral Negro
 Latitud: -24.55°S
 Longitud: -66.24°O
-Fecha de acceso: 2026-12-03 03:02:26 GMTUTC
+Fecha de acceso: 2026-12-03 03:32:04 GMTUTC
 
 Datos horarios preliminares transmitidos vía satélite.
 https://observatorioandino.com/estaciones
@@ -21017,3 +21017,4 @@ yyyy-mm-dd hh:mm:ss,yyyyddd,hh:mm:ss,°C,%,mbar,mm,m/s,°,w/m²,°C,cm
 2026-12-02 19:00:00,2026336,19:00:00,3.1,95.8,600.5,0,1.806,137.3,8.31,17.29,-0.2
 2026-12-02 20:00:00,2026336,20:00:00,1.83,98.3,601.2,0,1.792,125.7,0.22,16.83,-0.2
 2026-12-02 21:00:00,2026336,21:00:00,1.34,98.6,601.6,0,1.361,128.7,-0.21,16.32,-0.3
+2026-12-02 23:00:00,2026336,23:00:00,1.05,98.8,602.7,0,0.72,149.7,-0.19,15.3,-0.1
