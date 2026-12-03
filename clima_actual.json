@@ -10,44 +10,44 @@
     "cita": "Datos libres y gratuitos citando a: IANIGLA-CONICET, https://observatorioandino.com/estaciones",
     "url_oficial": "https://observatorioandino.com/A003/"
   },
-  "ultima_actualizacion": "2026-12-03 12:00:00",
+  "ultima_actualizacion": "2026-12-03 13:00:00",
   "actual": {
-    "temp_aire": 5.5,
-    "temp_suelo": 12.8,
-    "hum_rel": 58,
-    "pres_atm": 601.9,
-    "tendencia_presion": "Estable (+0.1 mbar)",
-    "vel_viento_kmh": 16.3,
-    "vel_viento_ms": 4.53,
-    "dir_viento_deg": 322,
-    "dir_viento_cardinal": "NO",
-    "irradiancia": 261,
+    "temp_aire": 8.7,
+    "temp_suelo": 12.3,
+    "hum_rel": 43,
+    "pres_atm": 601.4,
+    "tendencia_presion": "Estable (-0.3 mbar)",
+    "vel_viento_kmh": 13.4,
+    "vel_viento_ms": 3.71,
+    "dir_viento_deg": 90,
+    "dir_viento_cardinal": "E",
+    "irradiancia": 735,
     "alt_nieve": 0.0,
-    "sensacion_termica": 2.2,
-    "punto_rocio": -2.1,
+    "sensacion_termica": 6.5,
+    "punto_rocio": -3.3,
     "precipitacion_horaria": 0.0
   },
   "estadisticas_24h": {
     "temp_aire": {
       "min": 0.1,
       "min_time": "05:00",
-      "max": 10.9,
-      "max_time": "12:00",
-      "avg": 4.2
+      "max": 8.7,
+      "max_time": "13:00",
+      "avg": 4.1
     },
     "temp_suelo": {
       "min": 10.7,
       "min_time": "08:00",
       "max": 17.8,
       "max_time": "15:00",
-      "avg": 14.6
+      "avg": 14.4
     },
     "hum_rel": {
       "min": 35.1,
       "min_time": "09:00",
       "max": 99.1,
       "max_time": "02:00",
-      "avg": 78.5
+      "avg": 78.2
     },
     "pres_atm": {
       "min": 600.1,
@@ -57,27 +57,13 @@
       "avg": 601.4
     },
     "viento_max_kmh": 16.3,
-    "viento_avg_kmh": 7.8,
+    "viento_avg_kmh": 7.9,
     "lluvia_acumulada_24h": 0.0,
     "lluvia_acumulada_48h": 0.0,
-    "irradiancia_max": 1226.0,
+    "irradiancia_max": 960.0,
     "nieve_max_24h": 0.6
   },
   "serie_reciente": [
-    {
-      "fecha": "2026-11-26 12:00",
-      "hora": "12:00",
-      "dia": "26/11",
-      "temp": 6.9,
-      "temp_suelo": 14.3,
-      "hum": 68.0,
-      "pres": 602.1,
-      "viento_kmh": 12.4,
-      "dir_deg": 125.0,
-      "irrad": 319.0,
-      "precip": 0.0,
-      "nieve": 0.0
-    },
     {
       "fecha": "2026-11-26 13:00",
       "hora": "13:00",
@@ -2343,6 +2329,20 @@
       "viento_kmh": 16.3,
       "dir_deg": 322.0,
       "irrad": 261.0,
+      "precip": 0.0,
+      "nieve": 0.0
+    },
+    {
+      "fecha": "2026-12-03 13:00",
+      "hora": "13:00",
+      "dia": "03/12",
+      "temp": 8.7,
+      "temp_suelo": 12.3,
+      "hum": 43.0,
+      "pres": 601.4,
+      "viento_kmh": 13.4,
+      "dir_deg": 90.0,
+      "irrad": 735.0,
       "precip": 0.0,
       "nieve": 0.0
     }
