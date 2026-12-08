@@ -14,7 +14,7 @@
     "inicio": "2024-04-23",
     "fin": "2026-12-08",
     "total_dias": 888,
-    "total_registros_horarios": 21140
+    "total_registros_horarios": 21141
   },
   "records": {
     "temp_min": {
@@ -621,9 +621,9 @@
       "t_med": 7.6,
       "t_min_abs": 0.1,
       "t_max_abs": 17.5,
-      "s_med": 14.8,
+      "s_med": 14.9,
       "hum_med": 38.0,
-      "pres_med": 600.4,
+      "pres_med": 600.3,
       "lluvia_total": 0.0,
       "dias_lluvia": 0,
       "dias_nieve": 5,
@@ -14829,15 +14829,15 @@
       "fecha": "2026-12-08",
       "t_min": 4.0,
       "t_max": 15.5,
-      "t_med": 9.2,
+      "t_med": 9.3,
       "s_min": 11.6,
       "s_max": 20.4,
-      "s_med": 15.2,
+      "s_med": 15.5,
       "hum_med": 10.0,
-      "pres_med": 599.6,
+      "pres_med": 599.5,
       "lluvia": 0.0,
       "v_max": 17.8,
-      "v_med": 11.5,
+      "v_med": 11.8,
       "nieve_max": 1.0,
       "sol_max": 1220.0
     }
