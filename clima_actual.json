@@ -10,21 +10,21 @@
     "cita": "Datos libres y gratuitos citando a: IANIGLA-CONICET, https://observatorioandino.com/estaciones",
     "url_oficial": "https://observatorioandino.com/A003/"
   },
-  "ultima_actualizacion": "2026-12-10 07:00:00",
+  "ultima_actualizacion": "2026-12-10 08:00:00",
   "actual": {
-    "temp_aire": 2.9,
-    "temp_suelo": 10.5,
-    "hum_rel": 20,
-    "pres_atm": 597.8,
-    "tendencia_presion": "Estable (-0.4 mbar)",
-    "vel_viento_kmh": 28.4,
-    "vel_viento_ms": 7.89,
-    "dir_viento_deg": 14,
-    "dir_viento_cardinal": "NNE",
-    "irradiancia": 20,
+    "temp_aire": 6.9,
+    "temp_suelo": 10.3,
+    "hum_rel": 12,
+    "pres_atm": 598.1,
+    "tendencia_presion": "Estable (+0.5 mbar)",
+    "vel_viento_kmh": 19.3,
+    "vel_viento_ms": 5.35,
+    "dir_viento_deg": 343,
+    "dir_viento_cardinal": "NNO",
+    "irradiancia": 351,
     "alt_nieve": 0.0,
-    "sensacion_termica": -2.5,
-    "punto_rocio": -18.0,
+    "sensacion_termica": 3.5,
+    "punto_rocio": -20.1,
     "precipitacion_horaria": 0.0
   },
   "estadisticas_24h": {
@@ -33,7 +33,7 @@
       "min_time": "06:00",
       "max": 15.5,
       "max_time": "16:00",
-      "avg": 8.4
+      "avg": 8.6
     },
     "temp_suelo": {
       "min": 10.2,
@@ -47,14 +47,14 @@
       "min_time": "14:00",
       "max": 21.5,
       "max_time": "06:00",
-      "avg": 11.4
+      "avg": 11.3
     },
     "pres_atm": {
       "min": 597.6,
       "min_time": "05:00",
       "max": 599.8,
       "max_time": "13:00",
-      "avg": 598.8
+      "avg": 598.7
     },
     "viento_max_kmh": 28.4,
     "viento_avg_kmh": 16.3,
@@ -64,20 +64,6 @@
     "nieve_max_24h": 1.2
   },
   "serie_reciente": [
-    {
-      "fecha": "2026-12-03 07:00",
-      "hora": "07:00",
-      "dia": "03/12",
-      "temp": 4.0,
-      "temp_suelo": 11.1,
-      "hum": 45.0,
-      "pres": 601.2,
-      "viento_kmh": 5.1,
-      "dir_deg": 235.0,
-      "irrad": 46.0,
-      "precip": 0.0,
-      "nieve": 0.0
-    },
     {
       "fecha": "2026-12-03 08:00",
       "hora": "08:00",
@@ -2301,6 +2287,20 @@
       "viento_kmh": 28.4,
       "dir_deg": 14.0,
       "irrad": 20.0,
+      "precip": 0.0,
+      "nieve": 0.0
+    },
+    {
+      "fecha": "2026-12-10 08:00",
+      "hora": "08:00",
+      "dia": "10/12",
+      "temp": 6.9,
+      "temp_suelo": 10.3,
+      "hum": 12.0,
+      "pres": 598.1,
+      "viento_kmh": 19.3,
+      "dir_deg": 343.0,
+      "irrad": 351.0,
       "precip": 0.0,
       "nieve": 0.0
     }
