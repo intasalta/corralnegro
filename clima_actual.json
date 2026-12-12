@@ -10,20 +10,20 @@
     "cita": "Datos libres y gratuitos citando a: IANIGLA-CONICET, https://observatorioandino.com/estaciones",
     "url_oficial": "https://observatorioandino.com/A003/"
   },
-  "ultima_actualizacion": "2026-12-12 10:00:00",
+  "ultima_actualizacion": "2026-12-12 11:00:00",
   "actual": {
-    "temp_aire": 8.7,
-    "temp_suelo": 10.4,
-    "hum_rel": 11,
-    "pres_atm": 599.4,
-    "tendencia_presion": "Subiendo (+1.2 mbar)",
-    "vel_viento_kmh": 16.8,
-    "vel_viento_ms": 4.65,
-    "dir_viento_deg": 284,
-    "dir_viento_cardinal": "ONO",
-    "irradiancia": 824,
-    "alt_nieve": 0.0,
-    "sensacion_termica": 6.1,
+    "temp_aire": 10.8,
+    "temp_suelo": 11.6,
+    "hum_rel": 9,
+    "pres_atm": 599.5,
+    "tendencia_presion": "Estable (+0.9 mbar)",
+    "vel_viento_kmh": 13.8,
+    "vel_viento_ms": 3.83,
+    "dir_viento_deg": 8,
+    "dir_viento_cardinal": "N",
+    "irradiancia": 1013,
+    "alt_nieve": 0.8,
+    "sensacion_termica": 10.8,
     "punto_rocio": -20.6,
     "precipitacion_horaria": 0.0
   },
@@ -47,7 +47,7 @@
       "min_time": "11:00",
       "max": 28.7,
       "max_time": "05:00",
-      "avg": 15.9
+      "avg": 15.8
     },
     "pres_atm": {
       "min": 597.8,
@@ -61,23 +61,9 @@
     "lluvia_acumulada_24h": 0.0,
     "lluvia_acumulada_48h": 0.0,
     "irradiancia_max": 1220.0,
-    "nieve_max_24h": 0.1
+    "nieve_max_24h": 0.8
   },
   "serie_reciente": [
-    {
-      "fecha": "2026-12-05 10:00",
-      "hora": "10:00",
-      "dia": "05/12",
-      "temp": 7.6,
-      "temp_suelo": 10.4,
-      "hum": 20.0,
-      "pres": 600.7,
-      "viento_kmh": 9.8,
-      "dir_deg": 348.0,
-      "irrad": 820.0,
-      "precip": 0.0,
-      "nieve": 0.0
-    },
     {
       "fecha": "2026-12-05 11:00",
       "hora": "11:00",
@@ -2331,6 +2317,20 @@
       "irrad": 824.0,
       "precip": 0.0,
       "nieve": 0.0
+    },
+    {
+      "fecha": "2026-12-12 11:00",
+      "hora": "11:00",
+      "dia": "12/12",
+      "temp": 10.8,
+      "temp_suelo": 11.6,
+      "hum": 9.0,
+      "pres": 599.5,
+      "viento_kmh": 13.8,
+      "dir_deg": 8.0,
+      "irrad": 1013.0,
+      "precip": 0.0,
+      "nieve": 0.8
     }
   ]
 }
